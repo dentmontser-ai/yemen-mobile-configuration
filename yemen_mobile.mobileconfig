@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>PayloadContent</key>
+    <array>
+        <dict>
+            <key>PayloadIdentifier</key>
+            <string>com.manus.yemenmobile.apn</string>
+            <key>PayloadUUID</key>
+            <string>a54a3472-3c81-4009-a7e3-17d1a1537f19</string>
+            <key>PayloadType</key>
+            <string>com.apple.cellular</string>
+            <key>PayloadVersion</key>
+            <integer>1</integer>
+            <key>APNs</key>
+            <array>
+                <dict>
+                    <key>apn</key>
+                    <string>ymdata</string>
+                    <key>username</key>
+                    <string>ymdata</string>
+                    <key>password</key>
+                    <string>ymdata</string>
+                </dict>
+            </array>
+        </dict>
+    </array>
+    <key>PayloadIdentifier</key>
+    <string>Yemen-Mobile-APN-Config</string>
+    <key>PayloadUUID</key>
+    <string>f856278a-7728-449d-a633-9c8a8f16a9c4</string>
+    <key>PayloadType</key>
+    <string>Configuration</string>
+    <key>PayloadVersion</key>
+    <integer>1</integer>
+    <key>PayloadDisplayName</key>
+    <string>Yemen Mobile 4G Settings</string>
+    <key>PayloadDescription</key>
+    <string>تثبيت إعدادات الإنترنت (4G) لشبكة يمن موبايل. تثبيت هذا الملف سيقوم بضبط نقاط الوصول تلقائياً.</string>
+</dict>
+</plist>
